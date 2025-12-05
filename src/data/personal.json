@@ -1,0 +1,44 @@
+{
+  "name": "UHasanU",
+  "headline": "",
+  "about": [
+    "I'm a passionate web developer with a love for creating clean, efficient, and user-friendly\nwebsites.\nCurrently learning modern web technologies and best practices to build amazing digital\nexperiences.\nI enjoy turning ideas into reality through code and continuous learning."
+  ],
+  "skills": [],
+  "links": {
+    "github": "https://github.com/UHasanU",
+    "linkedin": "https://linkedin.com/in/uhasanu/"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Website",
+      "category": "Imported",
+      "date": "2024-06-01",
+      "description": "",
+      "tags": [
+        "A1"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "category": "Imported",
+      "date": "2024-06-01",
+      "description": "",
+      "tags": [
+        "A1"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Weather Dashboard",
+      "category": "Imported",
+      "date": "2024-06-01",
+      "description": "",
+      "tags": [
+        "A1"
+      ]
+    }
+  ]
+}

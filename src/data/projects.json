@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "title": "Personal Portfolio",
+    "category": "Web",
+    "date": "2024-10-01",
+    "description": "A responsive portfolio showcasing projects, skills, and contact information.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Todo App",
+    "category": "Web",
+    "date": "2024-11-15",
+    "description": "A simple todo application with local storage persistence.",
+    "tags": [
+      "React",
+      "localStorage"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Data Viz Demo",
+    "category": "Data",
+    "date": "2025-01-12",
+    "description": "Interactive charts demonstrating data visualization basics.",
+    "tags": [
+      "D3",
+      "SVG"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Skills & Technologies",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "Imported from Assignment 1 markup: Skills & Technologies",
+    "tags": [
+      "A1"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "E-Commerce Website",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "Imported from Assignment 1 markup: E-Commerce Website",
+    "tags": [
+      "A1"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Projects",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "Imported from Assignment 1 markup: Projects",
+    "tags": [
+      "A1"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Task Management App",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "Imported from Assignment 1 markup: Task Management App",
+    "tags": [
+      "A1"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Portfolio Home",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "Imported from Assignment 1 markup: Portfolio Home",
+    "tags": [
+      "A1"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Weather Dashboard",
+    "category": "Imported",
+    "date": "2024-06-01",
+    "description": "",
+    "tags": [
+      "A1"
+    ]
+  }
+]

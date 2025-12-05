@@ -1,0 +1,37 @@
+.fade-in {
+  opacity: 0;
+  transform: translateY(6px);
+  animation: fadeIn .35s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.slide-in {
+  opacity: 0;
+  transform: translateX(12px);
+  animation: slideIn .35s ease forwards;
+}
+@keyframes slideIn { to { opacity: 1; transform: none; } }
+
+.spin {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.collapsible {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease;
+}
+
+.collapsible.open {
+  max-height: 600px;
+}
